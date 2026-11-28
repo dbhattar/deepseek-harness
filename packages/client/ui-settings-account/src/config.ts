@@ -26,6 +26,7 @@ export interface Config extends ContactConfig {
 export const Config = z.object({
   contactFormUrl: ContactConfigFields.contactFormUrl,
   contactSource: ContactConfigFields.contactSource,
+  showSignIn: ContactConfigFields.showSignIn,
   version: OnboardingSettingsFields.version.volatile(),
   step: OnboardingSettingsFields.step.volatile(),
   purpose: OnboardingSettingsFields.purpose.volatile(),
